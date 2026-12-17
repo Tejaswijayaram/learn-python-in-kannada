@@ -1,1 +1,1 @@
-print("Namasthe cbd")
+print("Vandhanegalu cbd")
